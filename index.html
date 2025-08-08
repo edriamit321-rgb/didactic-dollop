@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>נחש - משחק</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="top-bar">
+        <div class="score" id="score">ניקוד: 0</div>
+        <div class="bonus" id="bonusTimer" hidden>בונוס: 5</div>
+      </div>
+
+      <canvas id="game" width="600" height="600" aria-label="לוח המשחק"></canvas>
+
+      <div id="overlay" class="overlay hidden" role="dialog" aria-modal="true">
+        <div class="overlay-content">
+          <div class="game-over-text">הפסדת לוזר</div>
+          <button id="restartBtn" class="restart-btn" type="button">להתחיל מחדש</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
